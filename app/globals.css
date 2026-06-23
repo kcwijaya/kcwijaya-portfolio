@@ -1,7 +1,7 @@
 @import 'tailwindcss';
 
 :root {
-  --background: #F7F5F2;
+  --background: #f7f5f2;
   --primary: #9466ea;
   --foreground: #171717;
   --font-jakarta: 'Plus Jakarta Sans', sans-serif;
@@ -16,7 +16,7 @@
 @media (prefers-color-scheme: dark) {
   :root {
     --foreground: #0a0a0a;
-    --background: #F7F5F2;
+    --background: #f7f5f2;
   }
 }
 

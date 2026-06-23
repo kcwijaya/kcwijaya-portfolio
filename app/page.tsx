@@ -1,5 +1,6 @@
 import { HeroBanner } from '@/components/HeroBanner';
 import { Navbar } from '@/components/Navbar';
+import { AboutSection } from '@/components/AboutSection';
 
 export default function Home() {
   return (
@@ -7,6 +8,7 @@ export default function Home() {
       <main className="flex flex-1 w-full flex-col items-center py-8 px-8 sm:items-start">
         <Navbar />
         <HeroBanner />
+        <AboutSection />
       </main>
     </div>
   );
