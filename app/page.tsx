@@ -3,6 +3,7 @@ import { Navbar } from '@/components/Navbar';
 import { AboutSection } from '@/components/AboutSection';
 import { ImpactSection } from '@/components/ImpactSection';
 import { ExperienceSection } from '@/components/ExperienceSection';
+import { EducationSection } from '@/components/EducationSection';
 
 export default function Home() {
   return (
@@ -13,6 +14,7 @@ export default function Home() {
         <AboutSection />
         <ImpactSection />
         <ExperienceSection />
+        <EducationSection />
       </main>
     </div>
   );
