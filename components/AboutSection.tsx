@@ -1,7 +1,7 @@
 export const AboutSection = () => {
   return (
     <section className="w-full py-24 px-16 bg-[#F7F5F2]" id="about">
-      <div className="max-w-5xl mx-auto flex flex-col gap-8">
+      <div className="max-w-6xl mx-auto flex flex-col gap-8">
         <p className="text-md font-bold tracking-widest text-primary uppercase">
           About Me
         </p>
@@ -41,7 +41,7 @@ export const AboutSection = () => {
               </span>{' '}
               - and that question followed me to Sirona Medical, where I helped
               build the first cloud-native radiology platform that runs entirely
-              in a browser — meaning any clinic, anywhere in the world, can
+              in a browser. This meant any clinic, anywhere in the world, can
               access the same AI-powered radiology tools as the best-resourced
               hospitals on the planet.
             </p>
