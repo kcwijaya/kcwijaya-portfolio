@@ -32,8 +32,8 @@ const RootsCard = ({
 const TimelineBullets = ({ bullets }: { bullets: string[] }) => (
   <ul className="flex flex-col gap-2">
     {bullets.map((bullet, i) => (
-      <li key={i} className="flex gap-3 text-sm text-gray-600 items-center">
-        <span className="text-primary shrink-0">—</span>
+      <li key={i} className="flex gap-3 text-sm text-gray-600">
+        <span className="text-primary shrink-0 mt-0.5">—</span>
         <span>{bullet}</span>
       </li>
     ))}
@@ -62,12 +62,14 @@ const TimelineItem = ({
   }[];
   isLast?: boolean;
 }) => (
-  <div className="flex gap-5">
+  <div className="flex gap-4 md:gap-5">
     <div className="flex flex-col items-center">
       <div className="w-3 h-3 rounded-full bg-primary shrink-0 mt-1" />
       {!isLast && <div className="w-px bg-gray-200 flex-1 mt-1" />}
     </div>
-    <div className={`flex flex-col gap-4 ${isLast ? 'pb-0' : 'pb-10'} flex-1`}>
+    <div
+      className={`flex flex-col gap-4 ${isLast ? 'pb-0' : 'pb-10'} flex-1 min-w-0`}
+    >
       <div>
         <p className="text-base font-semibold text-gray-900">{company}</p>
         {role && <p className="text-sm text-primary font-medium">{role}</p>}
@@ -101,9 +103,12 @@ const TimelineItem = ({
 
 export const ExperienceSection = () => {
   return (
-    <section className="w-full py-24 px-16 bg-[#F7F5F2]" id="experience">
+    <section
+      className="w-full py-16 md:py-24 px-6 md:px-16 bg-[#F7F5F2]"
+      id="experience"
+    >
       <div className="max-w-6xl mx-auto flex flex-col gap-8">
-        <p className="text-md font-bold tracking-widest text-primary uppercase">
+        <p className="text-xs font-semibold tracking-widest text-primary uppercase">
           Experience
         </p>
 
@@ -111,7 +116,7 @@ export const ExperienceSection = () => {
           <p className="text-xs font-semibold tracking-widest text-gray-400 uppercase">
             Where it started
           </p>
-          <div className="grid grid-cols-4 gap-2">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-2">
             <RootsCard
               icon="♥"
               org="Miles for Smiles"

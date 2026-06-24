@@ -2,13 +2,7 @@
 
 import Image from 'next/image';
 import { Button } from './common/Button';
-import {
-  ArrowDownTrayIcon,
-  EnvelopeIcon,
-  GlobeAmericasIcon,
-  MapPinIcon,
-  AcademicCapIcon,
-} from '@heroicons/react/16/solid';
+import { MapPinIcon, AcademicCapIcon } from '@heroicons/react/16/solid';
 import { FaLinkedin, FaGithub } from 'react-icons/fa';
 
 const InfoChip = ({
@@ -43,9 +37,9 @@ const InfoChips = () => (
 
 export const HeroBanner = () => {
   return (
-    <div className="flex flex-row items-center mx-auto max-w-7xl w-full min-h-[600px] px-16 py-8">
-      <div className="flex flex-col gap-6">
-        <h1 className="text-9xl font-bold leading-none relative mr-[-100px] z-10">
+    <div className="flex flex-col md:flex-row items-center mx-auto max-w-7xl w-full min-h-[600px] px-6 md:px-16 py-8 gap-8">
+      <div className="flex flex-col gap-6 z-10 w-full md:w-auto">
+        <h1 className="text-6xl md:text-9xl font-bold leading-none md:mr-[-100px]">
           Hi, I'm <br />
           <span className="text-primary">
             Kimberly
@@ -53,16 +47,14 @@ export const HeroBanner = () => {
             Wijaya.
           </span>
         </h1>
-
-        <p className="text-lg max-w-md leading-snug">
+        <p className="text-base md:text-lg max-w-md leading-snug">
           Staff software engineer, builder of thoughtful, high-impact products
           for real people, and{' '}
           <span className="text-primary">(almost always)</span> the most excited
           person in the room.
         </p>
         <InfoChips />
-
-        <div className="flex flex-row gap-4 items-center">
+        <div className="flex flex-row gap-4 items-center flex-wrap">
           <Button
             icon={<span>👋🏻</span>}
             label="Get to know me"
@@ -88,7 +80,7 @@ export const HeroBanner = () => {
         </div>
       </div>
 
-      <div className="relative w-3/5 h-[700px] shrink-0">
+      <div className="relative w-full md:w-3/5 h-[400px] md:h-[700px] shrink-0">
         <Image
           src="/headshot.jpg"
           alt="Kimberly Wijaya"
@@ -96,7 +88,7 @@ export const HeroBanner = () => {
           priority
           className="object-cover object-top rounded-xl"
         />
-        <div className="absolute inset-y-0 left-0 w-50 bg-gradient-to-r from-[#F7F5F2] to-transparent" />
+        <div className="absolute inset-y-0 left-0 w-32 md:w-50 bg-gradient-to-r from-[#F7F5F2] to-transparent" />
       </div>
     </div>
   );

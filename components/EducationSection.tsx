@@ -19,13 +19,13 @@ const awards = [
 
 export const EducationSection = () => {
   return (
-    <section className="w-full py-16 px-16 bg-white" id="education">
+    <section className="w-full py-16 px-6 md:px-16 bg-white" id="education">
       <div className="max-w-6xl mx-auto flex flex-col gap-12">
         <p className="text-xs font-semibold tracking-widest text-primary uppercase">
           Education
         </p>
 
-        <div className="flex flex-row gap-8 items-center">
+        <div className="flex flex-row gap-6 md:gap-8 items-start md:items-center">
           <Image
             src="/stanford.avif"
             alt="Stanford University"
@@ -37,23 +37,27 @@ export const EducationSection = () => {
             <p className="text-base font-semibold text-gray-900">
               Stanford University
             </p>
-            <div className="flex flex-row text-sm gap-3 items-center">
+            <div className="flex flex-col sm:flex-row text-sm gap-1 sm:gap-3 sm:items-center">
               <span className="font-medium text-gray-900">
                 B.S. in Computer Science
               </span>
-              <span className="text-xs text-gray-400">2013 – 2017</span>
-              <span className="text-xs rounded-full bg-primary/10 text-primary py-0.5 px-3">
-                Information
-              </span>
+              <div className="flex flex-row gap-2 items-center">
+                <span className="text-xs text-gray-400">2013 – 2017</span>
+                <span className="text-xs rounded-full bg-primary/10 text-primary py-0.5 px-3">
+                  Information
+                </span>
+              </div>
             </div>
-            <div className="flex flex-row text-sm gap-3 items-center">
+            <div className="flex flex-col sm:flex-row text-sm gap-1 sm:gap-3 sm:items-center">
               <span className="font-medium text-gray-900">
                 M.S. in Computer Science
               </span>
-              <span className="text-xs text-gray-400">2018</span>
-              <span className="text-xs rounded-full bg-primary/10 text-primary py-0.5 px-3">
-                Human-Computer Interaction · Artificial Intelligence
-              </span>
+              <div className="flex flex-row gap-2 items-center">
+                <span className="text-xs text-gray-400">2018</span>
+                <span className="text-xs rounded-full bg-primary/10 text-primary py-0.5 px-3">
+                  Human-Computer Interaction · Artificial Intelligence
+                </span>
+              </div>
             </div>
           </div>
         </div>
@@ -67,16 +71,20 @@ export const EducationSection = () => {
               <div key={award.title} className="flex gap-4 items-start">
                 <div className="w-1.5 h-1.5 rounded-full bg-primary shrink-0 mt-2" />
                 <div className="flex flex-col gap-1">
-                  <div className="flex flex-row gap-3 items-center">
+                  <div className="flex flex-col sm:flex-row sm:gap-3 sm:items-center gap-0.5">
                     <p className="text-sm font-medium text-gray-900">
                       {award.title}
                     </p>
-                    {award.year && (
-                      <span className="text-xs text-gray-400">
-                        {award.year}
+                    <div className="flex flex-row gap-2 items-center">
+                      {award.year && (
+                        <span className="text-xs text-gray-400">
+                          {award.year}
+                        </span>
+                      )}
+                      <span className="text-xs text-primary">
+                        {award.issuer}
                       </span>
-                    )}
-                    <span className="text-xs text-primary">{award.issuer}</span>
+                    </div>
                   </div>
                   <p className="text-xs text-gray-500 leading-relaxed max-w-2xl">
                     {award.description}

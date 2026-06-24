@@ -8,9 +8,11 @@ import Image from 'next/image';
 export const Footer = () => {
   return (
     <footer className="w-full bg-white" id="contact">
-      <div className="max-w-4xl mx-auto flex flex-row justify-between items-center">
-        <div className="w-full py-24 px-16 bg-white">
-          <div className="max-w-6xl mx-auto flex flex-col gap-8">
+      {/* CTA section */}
+      <div className="w-full py-16 md:py-24 px-6 md:px-16 bg-[#F7F5F2]">
+        <div className="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-12">
+          {/* Left */}
+          <div className="flex flex-col gap-8 flex-1">
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-2">
                 <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
@@ -18,16 +20,15 @@ export const Footer = () => {
                   Open to new opportunities
                 </p>
               </div>
-              <h2 className="text-4xl font-bold text-gray-900">
+              <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
                 Let's build something together.
               </h2>
-              <p className="text-lg text-gray-500 max-w-xl">
+              <p className="text-base md:text-lg text-gray-500 max-w-xl">
                 I'm actively looking for my next role. If you're working on
                 something meaningful, I'd love to hear about it.
               </p>
             </div>
-
-            <div className="flex flex-row gap-4 items-center">
+            <div className="flex flex-row gap-4 items-center flex-wrap">
               <Button
                 icon={<EnvelopeIcon className="w-4 h-4" />}
                 label="Say hello"
@@ -47,26 +48,29 @@ export const Footer = () => {
                 <FaLinkedin className="w-6 h-6" />
               </a>
               <a
-                href="https://github.com/kimberlywijaya"
+                href="https://github.com/kcwijaya"
                 className="text-primary hover:opacity-80"
               >
                 <FaGithub className="w-6 h-6" />
               </a>
             </div>
           </div>
-        </div>
-        <div className="relative w-64 h-64 shrink-0">
-          <Image
-            src="/footer-img.png"
-            alt="Kimberly Wijaya"
-            fill
-            className="object-cover object-top rounded-full"
-          />
+
+          {/* Right — photo */}
+          <div className="relative w-48 h-48 md:w-64 md:h-64 shrink-0 ring-4 ring-primary/20 rounded-full">
+            <Image
+              src="/footer-img.png"
+              alt="Kimberly Wijaya"
+              fill
+              className="object-cover object-top rounded-full"
+            />
+          </div>
         </div>
       </div>
 
-      <div className="w-full py-6 px-16 border-t border-gray-100">
-        <div className="max-w-6xl mx-auto flex flex-row justify-between items-center">
+      {/* Footer bar */}
+      <div className="w-full py-6 px-6 md:px-16 border-t border-gray-100">
+        <div className="max-w-6xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
           <p className="text-xs text-gray-400">
             © 2026 Kimberly Wijaya. All rights reserved.
           </p>
@@ -78,7 +82,7 @@ export const Footer = () => {
               <FaLinkedin className="w-4 h-4" />
             </a>
             <a
-              href="https://github.com/kimberlywijaya"
+              href="https://github.com/kcwijaya"
               className="text-gray-400 hover:text-primary transition-colors"
             >
               <FaGithub className="w-4 h-4" />

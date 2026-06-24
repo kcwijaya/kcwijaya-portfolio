@@ -1,16 +1,18 @@
 export const AboutSection = () => {
   return (
-    <section className="w-full py-24 px-16 bg-[#F7F5F2]" id="about">
+    <section
+      className="w-full py-16 md:py-24 px-6 md:px-16 bg-[#F7F5F2]"
+      id="about"
+    >
       <div className="max-w-6xl mx-auto flex flex-col gap-8">
-        <p className="text-md font-bold tracking-widest text-primary uppercase">
+        <p className="text-xs font-semibold tracking-widest text-primary uppercase">
           About Me
         </p>
         <div className="relative">
-          <span className="absolute -top-8 -left-6 text-[160px] leading-none text-primary opacity-10 select-none font-['Georgia']">
+          <span className="absolute -top-8 -left-2 md:-left-6 text-[120px] md:text-[160px] leading-none text-primary opacity-10 select-none font-['Georgia']">
             &ldquo;
           </span>
-
-          <div className="col-span-2 flex flex-col gap-6 text-lg leading-relaxed text-gray-700">
+          <div className="flex flex-col gap-6 text-base md:text-lg leading-relaxed text-gray-700">
             <p>
               I grew up between two worlds. Born and raised in Surabaya,
               Indonesia to a Filipino mother and an Indonesian father who had
