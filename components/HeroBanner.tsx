@@ -25,7 +25,11 @@ const InfoChip = ({
 );
 
 const InfoChips = () => (
-  <div className="flex flex-row gap-8 flex-wrap">
+  <div className="flex flex-row gap-4 flex-wrap">
+    <InfoChip
+      icon={<div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />}
+      label="Open to Work"
+    />
     <InfoChip
       icon={<MapPinIcon className="text-primary w-4 h-4" />}
       label="San Francisco, CA"
