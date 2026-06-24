@@ -11,6 +11,9 @@ const jakarta = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: 'Kimberly Wijaya',
   description: 'Personal portfolio website for Kimberly Wijaya',
+  icons: {
+    icon: '/favicon.svg',
+  },
 };
 
 export default function RootLayout({
