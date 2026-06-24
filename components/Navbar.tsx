@@ -3,6 +3,7 @@
 import { ArrowDownTrayIcon } from '@heroicons/react/24/solid';
 import { Button } from './common/Button';
 import { useEffect, useState } from 'react';
+import { track } from '@vercel/analytics';
 
 const NavBarItem = ({ label, href }: { label: string; href: string }) => {
   return (
@@ -47,7 +48,12 @@ export const Navbar = () => {
       <Button
         icon={<ArrowDownTrayIcon className="text-white w-4 h-3" />}
         label="Resume"
-        onClick={() => window.open('/resume.pdf', '_blank')}
+        onClick={() => {
+          track('download_resume', {
+            location: 'navbar',
+          });
+          window.open('/resume.pdf', '_blank');
+        }}
         variant="primary"
       />
     </div>

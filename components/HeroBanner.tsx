@@ -4,6 +4,7 @@ import Image from 'next/image';
 import { Button } from './common/Button';
 import { MapPinIcon, AcademicCapIcon } from '@heroicons/react/16/solid';
 import { FaLinkedin, FaGithub } from 'react-icons/fa';
+import { track } from '@vercel/analytics';
 
 const InfoChip = ({
   icon,
@@ -58,23 +59,47 @@ export const HeroBanner = () => {
           <Button
             icon={<span>👋🏻</span>}
             label="Get to know me"
-            onClick={() =>
+            onClick={() => {
+              track('about-click', {
+                location: 'hero',
+              });
               document
                 .getElementById('about')
-                ?.scrollIntoView({ behavior: 'smooth' })
-            }
+                ?.scrollIntoView({ behavior: 'smooth' });
+            }}
             variant="primary"
           />
           <Button
             icon={<span>💌</span>}
             label="Say hello"
-            onClick={() => window.open('mailto:kimcwijaya@gmail.com')}
+            onClick={() => {
+              track('contact', {
+                location: 'hero',
+              });
+              window.open('mailto:kimcwijaya@gmail.com');
+            }}
             variant="secondary"
           />
-          <a href="https://www.linkedin.com/in/kimberlywijaya/" target="_blank">
+          <a
+            href="https://www.linkedin.com/in/kimberlywijaya/"
+            target="_blank"
+            onClick={() => {
+              track('linkedin-click', {
+                location: 'hero',
+              });
+            }}
+          >
             <FaLinkedin className="w-6 h-6 text-primary hover:opacity-80" />
           </a>
-          <a href="https://github.com/kcwijaya" target="_blank">
+          <a
+            href="https://github.com/kcwijaya"
+            target="_blank"
+            onClick={() => {
+              track('github-click', {
+                location: 'hero',
+              });
+            }}
+          >
             <FaGithub className="w-6 h-6 text-primary hover:opacity-80" />
           </a>
         </div>
