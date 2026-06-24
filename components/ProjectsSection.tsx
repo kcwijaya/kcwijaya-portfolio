@@ -205,7 +205,10 @@ const ProjectCard = ({
 
 export const ProjectsSection = () => {
   return (
-    <section className="w-full py-24 px-16 bg-[#F7F5F2]" id="projects">
+    <section
+      className="w-full py-16 md:py-24 px-6 md:px-16 bg-[#F7F5F2]"
+      id="projects"
+    >
       <div className="max-w-6xl mx-auto flex flex-col gap-12">
         <p className="text-xs font-semibold tracking-widest text-primary uppercase">
           Projects
@@ -215,7 +218,7 @@ export const ProjectsSection = () => {
           <p className="text-xs font-semibold tracking-widest text-gray-400 uppercase">
             At work
           </p>
-          <div className="grid grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             {workProjects.map((p) => (
               <ProjectCard key={p.name} {...p} />
             ))}
@@ -226,7 +229,7 @@ export const ProjectsSection = () => {
           <p className="text-xs font-semibold tracking-widest text-gray-400 uppercase">
             At Stanford
           </p>
-          <div className="grid grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
             {stanfordProjects.map((p) => (
               <ProjectCard key={p.name} {...p} />
             ))}

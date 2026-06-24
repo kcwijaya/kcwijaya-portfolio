@@ -53,22 +53,14 @@ export const Footer = () => {
               <a
                 href="https://linkedin.com/in/kimberlywijaya"
                 className="text-primary hover:opacity-80"
-                onClick={() => {
-                  track('linkedin_click', {
-                    location: 'footer',
-                  });
-                }}
+                target="_blank"
               >
                 <FaLinkedin className="w-6 h-6" />
               </a>
               <a
                 href="https://github.com/kcwijaya"
                 className="text-primary hover:opacity-80"
-                onClick={() => {
-                  track('github_click', {
-                    location: 'footer',
-                  });
-                }}
+                target="_blank"
               >
                 <FaGithub className="w-6 h-6" />
               </a>
@@ -95,33 +87,18 @@ export const Footer = () => {
             <a
               href="https://linkedin.com/in/kimberlywijaya"
               className="text-gray-400 hover:text-primary transition-colors"
-              onClick={() => {
-                track('linkedin_click', {
-                  location: 'footer-bar',
-                });
-              }}
             >
               <FaLinkedin className="w-4 h-4" />
             </a>
             <a
               href="https://github.com/kcwijaya"
               className="text-gray-400 hover:text-primary transition-colors"
-              onClick={() => {
-                track('github_click', {
-                  location: 'footer-bar',
-                });
-              }}
             >
               <FaGithub className="w-4 h-4" />
             </a>
             <a
               href="mailto:kimcwijaya@gmail.com"
               className="text-gray-400 hover:text-primary transition-colors text-xs"
-              onClick={() => {
-                track('contact', {
-                  location: 'footer-bar',
-                });
-              }}
             >
               kimcwijaya at gmail dot com
             </a>

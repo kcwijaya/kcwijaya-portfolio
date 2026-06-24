@@ -13,14 +13,14 @@ const InfoChip = ({
   icon: React.ReactNode;
   label: string;
 }) => (
-  <div className="flex flex-row gap-2 items-center">
+  <div className="flex flex-row gap-1 items-center">
     {icon}
     <p className="text-sm text-primary font-semibold">{label}</p>
   </div>
 );
 
 const InfoChips = () => (
-  <div className="flex flex-row gap-4 flex-wrap">
+  <div className="flex flex-row gap-3 flex-wrap">
     <InfoChip
       icon={<div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />}
       label="Open to Work"
@@ -80,15 +80,7 @@ export const HeroBanner = () => {
             }}
             variant="secondary"
           />
-          <a
-            href="https://www.linkedin.com/in/kimberlywijaya/"
-            target="_blank"
-            onClick={() => {
-              track('linkedin-click', {
-                location: 'hero',
-              });
-            }}
-          >
+          <a href="https://www.linkedin.com/in/kimberlywijaya/" target="_blank">
             <FaLinkedin className="w-6 h-6 text-primary hover:opacity-80" />
           </a>
           <a
