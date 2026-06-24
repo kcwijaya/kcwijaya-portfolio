@@ -37,11 +37,20 @@ export const Navbar = () => {
 
   return (
     <div
-      className={`w-full flex flex-row gap-8 items-center ${visible ? '' : 'hidden'} fixed top-0  bg-background  border-b border-gray-100 z-1000 py-4 px-12`}
+      className={`w-full flex flex-row gap-8 items-center justify-between ${visible ? '' : 'hidden'} fixed top-0  bg-background  border-b border-gray-100 z-1000 py-4 px-12`}
     >
-      {ITEMS.map((item) => (
-        <NavBarItem key={item.label} label={item.label} href={item.href} />
-      ))}
+      <div className="flex flex-row gap-8 items-center">
+        {ITEMS.map((item) => (
+          <NavBarItem key={item.label} label={item.label} href={item.href} />
+        ))}
+      </div>
+
+      <Button
+        icon={<ArrowDownTrayIcon className="text-white w-4 h-4" />}
+        label="Resume"
+        onClick={() => window.open('/resume.pdf', '_blank')}
+        variant="primary"
+      />
     </div>
   );
 };

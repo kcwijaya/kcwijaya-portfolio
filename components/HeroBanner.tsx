@@ -75,10 +75,10 @@ export const HeroBanner = () => {
             onClick={() => window.open('mailto:kimcwijaya@gmail.com')}
             variant="secondary"
           />
-          <a href="#">
+          <a href="https://www.linkedin.com/in/kimberlywijaya/" target="_blank">
             <FaLinkedin className="w-6 h-6 text-primary hover:opacity-80" />
           </a>
-          <a href="#">
+          <a href="https://github.com/kcwijaya" target="_blank">
             <FaGithub className="w-6 h-6 text-primary hover:opacity-80" />
           </a>
         </div>

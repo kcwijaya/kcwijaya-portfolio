@@ -1,9 +1,26 @@
 import Image from 'next/image';
 
+const awards = [
+  {
+    title: 'Global Citizenship Award',
+    issuer: 'East Asia Regional Council of Schools',
+    year: '2012',
+    description:
+      'Given to one student per member school. "Strongly committed to engagement and action to make our world a better place."',
+  },
+  {
+    title: 'Boothe Prize Nomination for Excellence in Writing',
+    issuer: 'Stanford University',
+    year: null,
+    description:
+      'Nominated for my paper, "Colons, Parentheses, and Underscores: the Doomed Linguistic Potential of Emoticons in the Modern Age."',
+  },
+];
+
 export const EducationSection = () => {
   return (
-    <section className="w-full py-24 px-16 bg-white" id="education">
-      <div className="max-w-6xl mx-auto flex flex-col gap-8">
+    <section className="w-full py-16 px-16 bg-white" id="education">
+      <div className="max-w-6xl mx-auto flex flex-col gap-12">
         <p className="text-xs font-semibold tracking-widest text-primary uppercase">
           Education
         </p>
@@ -38,6 +55,35 @@ export const EducationSection = () => {
                 Human-Computer Interaction · Artificial Intelligence
               </span>
             </div>
+          </div>
+        </div>
+
+        <div className="flex flex-col gap-6">
+          <p className="text-xs font-semibold tracking-widest text-gray-400 uppercase">
+            Recognition
+          </p>
+          <div className="flex flex-col gap-4">
+            {awards.map((award) => (
+              <div key={award.title} className="flex gap-4 items-start">
+                <div className="w-1.5 h-1.5 rounded-full bg-primary shrink-0 mt-2" />
+                <div className="flex flex-col gap-1">
+                  <div className="flex flex-row gap-3 items-center">
+                    <p className="text-sm font-medium text-gray-900">
+                      {award.title}
+                    </p>
+                    {award.year && (
+                      <span className="text-xs text-gray-400">
+                        {award.year}
+                      </span>
+                    )}
+                    <span className="text-xs text-primary">{award.issuer}</span>
+                  </div>
+                  <p className="text-xs text-gray-500 leading-relaxed max-w-2xl">
+                    {award.description}
+                  </p>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </div>
