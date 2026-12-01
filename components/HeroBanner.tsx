@@ -22,8 +22,8 @@ const InfoChip = ({
 const InfoChips = () => (
   <div className="flex flex-row gap-3 flex-wrap">
     <InfoChip
-      icon={<div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />}
-      label="Open to Work"
+      icon={<div className="w-2 h-2 rounded-full bg-gray-400" />}
+      label="Not open to roles"
     />
     <InfoChip
       icon={<MapPinIcon className="text-primary w-4 h-4" />}

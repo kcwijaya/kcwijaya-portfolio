@@ -14,17 +14,17 @@ export const Footer = () => {
           <div className="flex flex-col gap-8 flex-1">
             <div className="flex flex-col gap-3">
               <div className="flex items-center gap-2">
-                <div className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-                <p className="text-xs font-semibold text-green-600">
-                  Open to new opportunities
+                <div className="w-2 h-2 rounded-full bg-gray-400" />
+                <p className="text-xs font-semibold text-gray-600">
+                  Not open to roles
                 </p>
               </div>
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900">
                 Let's build something together.
               </h2>
               <p className="text-base md:text-lg text-gray-500 max-w-xl">
-                I'm actively looking for my next role. If you're working on
-                something meaningful, I'd love to hear about it.
+                I'm not looking for a new role right now. If you'd like to
+                connect, I'd love to hear from you.
               </p>
             </div>
             <div className="flex flex-row gap-4 items-center flex-wrap">
